@@ -1,0 +1,9 @@
+{
+  "name": "m8ven-sign-in-fixture",
+  "version": "1.0.0",
+  "description": "M8ven sign-in fixture (internal test). Not a product.",
+  "homepage": "https://m8ven.ai",
+  "author": {
+    "name": "The M8ven team"
+  }
+}

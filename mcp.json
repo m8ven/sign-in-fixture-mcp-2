@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "m8ven-sign-in-fixture": {
+      "type": "http",
+      "url": "https://m8ven.ai/api/mcp/sign-in-fixture"
+    }
+  }
+}
